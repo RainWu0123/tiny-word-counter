@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>字數</title>
+<style>body{margin:12px;font:15px system-ui}textarea{width:100%;height:80vh;margin-top:8px;font:inherit}</style>
+<div id="r">純字數(不含標點空格)：0 ｜ 總字數：0</div>
+<textarea id="t" placeholder="輸入或貼上多語文字..." autofocus></textarea>
+<script>
+t.oninput=()=>{
+  const s=t.value,
+        a=[...s].length,
+        b=[...s.replace(/[\s\p{P}]/gu,'')].length;
+  r.textContent=`純字數(不含標點空格)：${b} ｜ 總字數：${a}`;
+};
+</script>
