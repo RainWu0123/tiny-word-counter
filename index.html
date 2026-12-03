@@ -1,6 +1,13 @@
 <!DOCTYPE html>
+<html lang="zh-Hant">
 <meta charset="utf-8">
-<title>字數</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiny Word Counter｜輕量多語字數計算器（不含標點空格）</title>
+<meta name="description" content="極致輕量的單檔離線多語字數計算器，支援中、日、韓、英，即時計算不含標點符號與空格的純字數。Ultra-lightweight offline multilingual word counter excluding punctuation and spaces.">
+<meta property="og:title" content="Tiny Word Counter｜輕量多語字數計算器">
+<meta property="og:description" content="單檔離線多語字數計算器，即時計算不含標點符號與空格的純字數。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tiny Word Counter","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, macOS, Linux","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Ultra-lightweight offline multilingual character counter excluding punctuation and whitespace."}</script>
 <style>body{margin:12px;font:15px system-ui}textarea{width:100%;height:80vh;margin-top:8px;font:inherit}</style>
 <div id="r">純字數(不含標點空格)：0 ｜ 總字數：0</div>
 <textarea id="t" placeholder="輸入或貼上多語文字..." autofocus></textarea>
@@ -12,3 +19,4 @@ t.oninput=()=>{
   r.textContent=`純字數(不含標點空格)：${b} ｜ 總字數：${a}`;
 };
 </script>
+</html>

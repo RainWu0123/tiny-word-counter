@@ -1,0 +1,20 @@
+# Tiny Word Counter
+
+> An ultra-lightweight, single-file, offline multilingual desktop word and character counter written in vanilla HTML/JS. Supports counting characters excluding all Unicode punctuation and whitespace.
+
+## Repository
+- Source: https://github.com/RainWu0123/tiny-word-counter
+- Live Demo (GitHub Pages): https://rainwu0123.github.io/tiny-word-counter/
+- License: MIT
+
+## Core Features
+- Single standalone HTML file (`index.html`) with zero external dependencies.
+- Works 100% offline on Windows, macOS, and Linux via any modern browser.
+- Multilingual Unicode support (Chinese, Japanese, Korean, English, Emoji).
+- Excludes all full-width and half-width punctuation and whitespace using `/[\s\p{P}]/gu`.
+- Accurately counts Unicode code points using `[...str].length`.
+
+## Key Files
+- `index.html`: The complete standalone word counter application.
+- `README.md`: Multilingual documentation and FAQ.
+- `LICENSE`: MIT License.
